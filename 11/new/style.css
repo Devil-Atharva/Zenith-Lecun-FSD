@@ -1,0 +1,21 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+section{
+    display: flex;
+    background-color: black;
+    padding: 24px;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: b; 
+    align-items: c;
+}
+div{
+    border: 4px solid ghostwhite;
+    background-color: coral;
+    height: 250px;
+    width: 250px;
+    align-items: ;
+}

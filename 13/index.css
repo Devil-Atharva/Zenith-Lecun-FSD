@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: none;
+    border: 1px solid gray;
+    background-color: aliceblue;
+    /* display: flex; */
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 0px;
+    width: fit-content;
+    top: 45px;
+    position: absolute;
+}
+
+.mobile-button{
+    display: none;
+}
+
+header{
+    display: flex;
+}
+
+.menu-container{
+    order: -1;
+    background-color: rgb(252, 139, 2);
+    margin: 2px;
+    height: 40px; width: 40px;
+    border-radius: 50px;
+    border: 2px solid blue;
+
+}
+
+.menu-container:hover nav {
+    display: flex;
+}

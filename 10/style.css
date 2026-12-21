@@ -1,0 +1,8 @@
+div {
+    margin: 20px;
+    border: 5px solid rgb(121, 23, 6);
+    padding: 40px;
+    background-color: rgba(244, 101, 175, 0.747);
+    width: 200px;
+    height: 100px;
+}   
